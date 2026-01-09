@@ -1,0 +1,80 @@
+{
+  "config": {
+    "days": 3,
+    "num_bins": 20,
+    "num_vehicles": 2,
+    "routing_strategy": "trained",
+    "collection_threshold": 0.5
+  },
+  "metrics": {
+    "total_distance_km": 93.10820794024052,
+    "total_time_hours": 0.0,
+    "total_emissions_kg": 17.20639682735645,
+    "total_fuel_liters": 0.0,
+    "bins_collected": 4,
+    "overflow_events": 0,
+    "value_recovered_usd": 0.0,
+    "hazard_collected_score": 0.0,
+    "vehicle_utilization": 0.18454492039286993,
+    "distance_per_bin": 23.27705198506013,
+    "emissions_per_bin": 4.3015992068391125,
+    "value_per_km": 0.0
+  },
+  "daily_stats": [
+    {
+      "day": 0,
+      "bins_collected": 0,
+      "total_distance_km": 0,
+      "total_emissions_kg": 0,
+      "overflow_events": 0,
+      "avg_response_time": 2.609461811569904
+    },
+    {
+      "day": 1,
+      "bins_collected": 3,
+      "total_distance_km": 74.22504126474458,
+      "total_emissions_kg": 13.716787625724798,
+      "overflow_events": 0,
+      "avg_response_time": 2.78973096881974
+    },
+    {
+      "day": 2,
+      "bins_collected": 4,
+      "total_distance_km": 93.10820794024052,
+      "total_emissions_kg": 17.20639682735645,
+      "overflow_events": 0,
+      "avg_response_time": 2.5208344878221323
+    }
+  ],
+  "collection_events": [
+    {
+      "hour": 37,
+      "vehicle": "VEH_00",
+      "bin": "BIN_0007",
+      "weight_kg": 45.48814195085338,
+      "value_usd": 0.0
+    },
+    {
+      "hour": 40,
+      "vehicle": "VEH_00",
+      "bin": "BIN_0008",
+      "weight_kg": 43.81556983082759,
+      "value_usd": 0.0
+    },
+    {
+      "hour": 42,
+      "vehicle": "VEH_00",
+      "bin": "BIN_0012",
+      "weight_kg": 40.861831915232855,
+      "value_usd": 0.0
+    },
+    {
+      "hour": 66,
+      "vehicle": "VEH_00",
+      "bin": "BIN_0009",
+      "weight_kg": 54.37937669595611,
+      "value_usd": 0.0
+    }
+  ],
+  "timestamp": "2025-12-22T21:17:50.871202"
+}

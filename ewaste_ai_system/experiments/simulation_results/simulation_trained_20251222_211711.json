@@ -1,0 +1,35 @@
+{
+  "config": {
+    "days": 1,
+    "num_bins": 10,
+    "num_vehicles": 2,
+    "routing_strategy": "trained",
+    "collection_threshold": 0.7
+  },
+  "metrics": {
+    "total_distance_km": 0,
+    "total_time_hours": 0.0,
+    "total_emissions_kg": 0,
+    "total_fuel_liters": 0.0,
+    "bins_collected": 0,
+    "overflow_events": 0,
+    "value_recovered_usd": 0.0,
+    "hazard_collected_score": 0.0,
+    "vehicle_utilization": 0.0,
+    "distance_per_bin": 0.0,
+    "emissions_per_bin": 0.0,
+    "value_per_km": 0.0
+  },
+  "daily_stats": [
+    {
+      "day": 0,
+      "bins_collected": 0,
+      "total_distance_km": 0,
+      "total_emissions_kg": 0,
+      "overflow_events": 0,
+      "avg_response_time": 2.216639556005564
+    }
+  ],
+  "collection_events": [],
+  "timestamp": "2025-12-22T21:17:11.394263"
+}
